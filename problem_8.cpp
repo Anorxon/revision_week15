@@ -12,6 +12,8 @@ int main() {
             cin>>arr[i][j];
         }
     }
+
+
     for (int i = 0; i < m; i++) {
         int colsum=0;
         for (int j = 0; j < n; j++) {

@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+
 int main() {
     int n, count = 0, sum = 0;
     float average = 0;
@@ -20,4 +21,5 @@ int main() {
     }
     cout << count << endl;
     return 0;
+
 }

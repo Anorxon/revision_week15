@@ -7,6 +7,8 @@ void scaleArray(int* arr, int size, int factor) {
     }
 }
 
+
+
 int main() {
     int size, factor;
     cout << "Enter number of elements: ";

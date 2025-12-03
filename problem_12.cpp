@@ -7,6 +7,8 @@ void copyArray(int* src, int* dest, int size) {
     }
 }
 
+
+
 int main() {
     int size;
     cout << "Enter number of elements: ";

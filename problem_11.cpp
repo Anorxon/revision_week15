@@ -16,6 +16,8 @@ void reverseStr(char *str) {
         end--;
     }
 }
+
+
 int main() {
     char str[100];
     cout << "Please enter a string: ";

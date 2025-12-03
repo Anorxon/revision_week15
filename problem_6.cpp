@@ -12,6 +12,7 @@ int main() {
             noSpace += tolower(c);
         }
     }
+
     int length = noSpace.length();
     int mid = noSpace.length()/2;
     bool isPalindrome = true;

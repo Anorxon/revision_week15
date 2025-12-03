@@ -13,6 +13,7 @@ int search_count(int num, int search_num) {
         }
     }
 }
+
 int main() {
     int n, search_n;
     cout << "Please enter a number: ";

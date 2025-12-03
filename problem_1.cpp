@@ -15,6 +15,7 @@ int minDig(int n) {
     }
 }
 
+
 int main() {
     int n;
     cout << "Please enter a number: ";

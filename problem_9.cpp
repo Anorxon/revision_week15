@@ -10,6 +10,8 @@ int main() {
     for (int i = 0; i < n; i++) {
         cin >> my_vec[i];
     }
+
+
     int zeros = 0, positive = 0, negative = 0;
     for (int i=0; i < n; i++) {
         if (my_vec[i]>0) {

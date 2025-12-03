@@ -27,6 +27,8 @@ int secondLargest(const int* arr, int size) {
     return second;
 }
 
+
+
 int main() {
     int size;
     cout << "Enter number of elements: ";
